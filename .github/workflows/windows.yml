@@ -18,10 +18,10 @@ jobs:
       # Reproduce the Git for Windows default before checkout
       - run: git config --global core.autocrlf true
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Use Node LTS ✨
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
